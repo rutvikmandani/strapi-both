@@ -1,0 +1,2 @@
+# strapi-both
+strapi
