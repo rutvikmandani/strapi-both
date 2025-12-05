@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_shared_blogs",
+  "info": {
+    "displayName": "blog"
+  },
+  "options": {},
+  "attributes": {
+    "backToBlogs": {
+      "type": "string"
+    },
+    "publishedOn": {
+      "type": "string"
+    },
+    "share": {
+      "type": "string"
+    },
+    "readTime": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}
